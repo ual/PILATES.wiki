@@ -1,1 +1,0 @@
-- [ ] Catch stder from containers and handle in run.py
