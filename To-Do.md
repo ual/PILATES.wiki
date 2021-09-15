@@ -1,0 +1,1 @@
+- [ ] Catch stderr from containers and stop simulation steps
